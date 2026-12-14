@@ -12,7 +12,7 @@ source:
   sha256: 881f2b0a998eda59bad7200279605e943fb8f305c1eb835a4a46977224b5c906
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   build:
@@ -31,6 +31,7 @@ requirements:
     - sofa-softrobots ${{ major_minor }}.*
     - eigen
     - pybind11
+    - pybind11-abi
     - python
     - proxsuite
   run:
