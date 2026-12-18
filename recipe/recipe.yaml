@@ -1,6 +1,6 @@
 context:
   name: sofa-softrobotsinverse
-  version: "25.12.00"
+  version: "26.06.00"
   major_minor: ${{ (version | split('.'))[:2] | join('.') }}
 
 package:
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/SofaDefrost/SoftRobots.Inverse/archive/refs/tags/release-v${{ major_minor }}.tar.gz
-  sha256: 881f2b0a998eda59bad7200279605e943fb8f305c1eb835a4a46977224b5c906
+  sha256: d2fc16972bcce12058324d35d37c9ec4be8ac6a46b7e26ba142ec77e7d05bb2d
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
@@ -24,7 +24,7 @@ requirements:
       then:
         - python
         - cross-python_${{ target_platform }}
-        - pybind11        
+        - pybind11
   host:
     - sofa-devel ${{ major_minor }}.*
     - sofa-python3 ${{ major_minor }}.*
@@ -36,7 +36,7 @@ requirements:
     - proxsuite
   run:
     # sofa-softrobotsinverse is a devel library so it needs sofa-devel at runtime
-    - sofa-devel ${{ major_minor }}.*  
+    - sofa-devel ${{ major_minor }}.*
     - sofa-stlib ${{ major_minor }}.*
     - proxsuite
     - python
